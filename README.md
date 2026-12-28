@@ -22,7 +22,11 @@ Pozri [INDEX.md](INDEX.md) – prehľad kapitol. Systematika vyhlášky a člene
 
 ## Metóda
 
-Doslovné znenie jednotlivých ustanovení bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné ku dňu spracovania, s kontrolným súčtom SHA-256 zdrojového HTML) a nie je ručne upravované. Tabuľka sadzieb v § 10 ods. 1 je prevzatá v tvare, v akom ju poskytuje zdroj; jej logické čítanie vysvetľuje komentár k § 10. Výklad je vypracovaný bez využitia komerčných právnych databáz, výlučne zo samotného textu vyhlášky a jej poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie komentára.** Odkazy na iné predpisy sa uvádzajú len v rozsahu, v akom ich uvádza samotná vyhláška. Konkrétna výška výpočtového základu (§ 1 ods. 3 a 4) sa v komentári neuvádza; sumy v príkladoch odvodené od výpočtového základu sú hypotetické.
+Doslovné znenie jednotlivých ustanovení bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné ku dňu spracovania, s kontrolným súčtom SHA-256 zdrojového HTML) a nie je ručne upravované. Tabuľka sadzieb v § 10 ods. 1 je prevzatá v tvare, v akom ju poskytuje zdroj; jej logické čítanie vysvetľuje komentár k § 10. Výklad je vypracovaný bez využitia komerčných právnych databáz, výlučne zo samotného textu vyhlášky a jej poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Odkazy na iné predpisy sa uvádzajú len v rozsahu, v akom ich uvádza samotná vyhláška. Konkrétna výška výpočtového základu (§ 1 ods. 3 a 4) sa v komentári neuvádza; sumy v príkladoch odvodené od výpočtového základu sú hypotetické.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia a výhrada
 

@@ -22,6 +22,11 @@ Odsek 3 upravuje **DPH**. Ak je advokát platiteľom dane z pridanej hodnoty, od
 
 Príklad: Advokát – platiteľ DPH si uplatňuje tarifnú odmenu 400 eur a režijné paušály. Celková suma sa zvýši o daň z pridanej hodnoty podľa osobitného predpisu; advokát, ktorý platiteľom nie je, daň nepripočíta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/270/2015](https://obcan.justice.sk/content/public/item/8dd87979-3bd6-4f81-8454-5f497ac39db7) — 26. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-270-2015.md)
+  > „Právna zástupkyňa žalobcu mala nárok na odmenu za právne služby za jednotlivé úkony právnej služby spolu s príslušnou daňou z pridanej hodnoty. Právna zástupkyňa žalobcu bola pred podaním žaloby ako aj v priebehu súdneho konania advokátkou a súčasne aj platcom dane z pridanej hodnoty. Tieto skutočnosti preukázala krajskému súdu spolu s podaním žaloby, preto názor krajského súdu, ktorý konštatoval, že nevzniká právnej zástupkyni žalobcu právo na trovy právneho zastúpenia zvýšené o 20% dane z pridanej hodnoty (§ 18 ods. 3 vyhlášky č. 655/2004 Z. z.) z dôvodu, že nedoložila, že ako advokátka samostatne vykonávajúca advokáciu je platcom dane z pridanej hodnoty, odvolací súd vyhodnotil ako nesprávny.“
+
 ### § 19
 
 **Znenie predpisu:**
@@ -54,6 +59,11 @@ Ustanovenie § 20 je **pôvodným prechodným ustanovením** vyhlášky. Za úko
 
 Rozhodujúcim kritériom je **deň vykonania úkonu**, nie deň uzavretia zmluvy, začatia konania ani deň vyúčtovania. Pri veciach prebiehajúcich cez dátum účinnosti sa teda odmena delí – úkony vykonané pred 1. januárom 2005 sa ohodnotia podľa predchádzajúcej úpravy, neskoršie podľa tejto vyhlášky. Rovnaký princíp opakujú aj neskoršie prechodné ustanovenia § 20a až § 20d.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/101/2021](https://obcan.justice.sk/content/public/item/c943422d-8c27-4d6f-a65d-728133cf5ebb) — 3. 10. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-101-2021.md)
+  > „Dovolací súd poukazuje na ustanovenie § 20 Vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 655/2004 Z.z. o odmenách a náhradách advokátov za poskytovanie právnych služieb (ďalej len „Vyhláška č. 655/2004 Z.z.“), podľa ktorého ustanovenia sa za úkony právnych služieb vykonané pred dňom nadobudnutia účinnosti tejto vyhlášky patrí advokátovi odmena podľa doterajších predpisov. … Výpočet trov právneho zastúpenia pozostávajúcich z odmeny advokáta a náhrad jeho hotových výdavkov sa s poukazom na … spravuje Vyhláškou Ministerstva spravodlivosti Slovenskej republiky č. 163/2002 Z.z. o odmenách a náhradách advokátov za poskytovanie právnych služieb (ďalej len „Vyhláška č. 163/2002 Z.z.“), resp. jeho sadzobníkom, ktorý bol platný a účinný v čase vykonania štyroch úkonov právnych úkonov advokátom a konania vo veci (3MCdo/17/2010).“
+
 ### § 20a — Prechodné ustanovenie účinné od 1. júna 2009
 
 **Znenie predpisu:**
@@ -74,6 +84,11 @@ Ustanovenie § 20b je prechodným ustanovením k úpravám **účinným od 1. j�
 
 Na rozdiel od § 20a je tu rozhodujúci dátum uvedený priamo v texte, čo vylučuje výkladové pochybnosti. Aj tu je kritériom deň vykonania úkonu, takže pri dlhšie trvajúcich veciach sa jednotlivé úkony hodnotia podľa znenia účinného v deň ich vykonania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/68/2013](https://www.nsud.sk/data/att/ac7/629836.905c56.pdf) — 17. 12. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-68-2013.md)
+  > „Advokátovi totiž zásadne patrí odmena za úkony právnej služby, ktoré boli vykonané za účinnosti doterajších predpisov, t. j. predpisov účinných pred 01. júnom 2010, resp. 01. júlom 2013, pričom ako správne uvádza v odvolaní i žalobkyňa, správny súd nemôže vziať pri rozhodovaní do úvahy zmeny právnej úpravy, ktoré nastali po vydaní napadnutého rozhodnutia.“
+
 ### § 20c — Prechodné ustanovenie k úpravám účinným od 1. júla 2013
 
 **Znenie predpisu:**
@@ -83,6 +98,13 @@ Na rozdiel od § 20a je tu rozhodujúci dátum uvedený priamo v texte, čo vylu
 Ustanovenie § 20c je prechodným ustanovením k úpravám **účinným od 1. júla 2013**. Za úkony vykonané pred 1. júlom 2013 patrí advokátovi odmena podľa predpisov účinných do 30. júna 2013.
 
 Formulácia je presnejšia ako v § 20 až § 20b: namiesto „doterajších predpisov“ výslovne určuje rozhodné znenie – predpisy účinné do 30. júna 2013. Kritériom zostáva deň vykonania úkonu. Ustanovenie má dnes význam najmä pri dodatočnom rozhodovaní o náhrade trov v dlho trvajúcich veciach, v ktorých boli niektoré úkony vykonané pred týmto dňom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžp/28/2013](https://obcan.justice.sk/content/public/item/dbe1ff44-3dbf-4d43-a2ea-637854aa2f30) — 1. 4. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžp-28-2013.md)
+  > „Právny zástupca žalobcov pri vyčísľovaní postupoval podľa vyhlášky účinnej od 01.07.2013, avšak za úkony právnych služieb, ktoré boli vykonané pred 1. júlom 2013, patrí advokátovi odmena podľa predpisov účinných do 30. júna 2013“
+- *NS SR* [5Sžo/68/2013](https://www.nsud.sk/data/att/ac7/629836.905c56.pdf) — 17. 12. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-68-2013.md)
+  > „Advokátovi totiž zásadne patrí odmena za úkony právnej služby, ktoré boli vykonané za účinnosti doterajších predpisov, t. j. predpisov účinných pred 01. júnom 2010, resp. 01. júlom 2013, pričom ako správne uvádza v odvolaní i žalobkyňa, správny súd nemôže vziať pri rozhodovaní do úvahy zmeny právnej úpravy, ktoré nastali po vydaní napadnutého rozhodnutia.“
 
 ### § 20d — Prechodné ustanovenie k úpravám účinným od 1. januára 2024
 

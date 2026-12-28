@@ -30,6 +30,11 @@ Odsek 3 umožňuje uvedené spôsoby **kombinovať**. V praxi je častá kombin�
 
 Príklad: Advokátka dohodne s obchodnou spoločnosťou paušál 500 eur mesačne za bežné poradenstvo a hodinovú sadzbu 100 eur za zastupovanie v súdnych sporoch. Ide o prípustnú kombináciu paušálnej a hodinovej odmeny podľa § 2 ods. 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/23/2023](https://obcan.justice.sk/content/public/item/8fe87be7-1046-4fac-ac22-ecc50944c74f) — 28. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-23-2023.md)
+  > „Ustanovenia § 2 až § 8 vyhlášky č. 655/2004 Z. z. (prvá hlava druhej časti danej vyhlášky) neobsahujú nielen žiadnu úpravu týkajúcu sa samotnej formy dojednania zmluvnej odmeny, ale ani úpravy ohľadne toho, kde - v rámci akej písomnosti - môže byť zahrnutá dohoda o zmluvnej odmene, resp. môže byť obsiahnuté konštatovanie o jej dojednaní.“
+
 #### Hodinová odmena
 
 ### § 3
@@ -91,6 +96,11 @@ Spôsob výpočtu pomernej časti sa líši podľa typu paušálu. Pri časovom 
 Na rozdiel od § 8 ods. 4, ktorý pri podielovej odmene odkazuje pri predčasnom skončení na tarifnú odmenu, § 6 zostáva v rámci zmluvnej dohody a nevyžaduje prepočet podľa tarify.
 
 Príklad: Advokát mal za paušál 3 000 eur zastupovať klienta v celom konaní; klient zmluvu vypovedal po podaní žaloby a jednom pojednávaní. Advokát predloží špecifikáciu úkonov a nárokuje si pomernú časť zodpovedajúcu vykonanej práci, nie celý paušál.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/46/2024](https://obcan.justice.sk/content/public/item/30343937-00bc-43da-bb50-fc86c26e05e9) — 17. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-46-2024.md)
+  > „Z rozhodnutia sp. zn. 5Cdo/80/2020 zase vyplýva záver, že pokiaľ zmluvné strany mali pre prípad úspechu vo veci dohodnutú podielovú odmenu a pre prípad neúspechu vo veci mali dohodnutú paušálnu odmenu, avšak z dôvodu predčasnej smrti advokáta k právoplatnému skončeniu veci nedošlo (a teda úspech a ani neúspech nebol v konaní dosiahnutý), treba na daný prípad aplikovať … pričom advokátovi patrí pomerná časť dohodnutej paušálnej odmeny.“
 
 #### Podielová odmena
 
@@ -198,6 +208,14 @@ Odseky 8 a 9 zavádzajú **fiktívne tarifné hodnoty** pre veci, ktorých hodno
 
 Príklad: Pri žalobe o zaplatenie 10 000 eur prevyšuje hodnota sumu 6 638,78 eura o 3 361,22 eura, čo predstavuje tri začaté úseky po 1 659,70 eura. Sadzba za jeden úkon je 220,74 + 3 × 16,60 = 270,54 eura.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/2/2020](https://www.nsud.sk/data/att/2a2/638429.83f511.pdf) — 30. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-2-2020.md)
+  > „Dovolací súd sa s uvedenými rozhodnutiami oboznámil, pričom bolo nutné konštatovať, že uvedené rozhodnutia nebolo možné aplikovať na daný prípad, nakoľko v uvedených rozhodnutiach bolo predmetom sporu určenie vlastníckeho práva k motorovému vozidlu, k nehnuteľnosti, či vypratanie nehnuteľnosti, ktoré predmety boli oceniteľné peniazmi a z tohto dôvodu prichádzala do úvahy aplikácia ustanovenia § 10 ods. 1 vyhlášky č. 655/2004 Z. z.“
+  *Poznámka:* Dovolací súd tým odmietol aplikovať § 10 ods. 1 na incidenčný spor o vylúčenie veci z konkurznej podstaty.
+- *NS SR* [4MCdo/15/2013](https://obcan.justice.sk/content/public/item/355ca22b-e832-4d0e-9bc3-0e197093d74a) — 27. 1. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4MCdo-15-2013.md)
+  > „V preskúmavanej veci je nepochybné, že predmetom konania je určenie vlastníctva k nehnuteľnosti označenej žalobkyňou. Podkladom pre stanovenie základnej hodnoty za jeden úkon právnej služby je určenie hodnoty spornej nehnuteľnosti. Súdy pri stanovení hodnoty nehnuteľnosti vychádzajú zo všeobecnej (trhovej) hodnoty veci.“
+
 ### § 11
 
 **Znenie predpisu:**
@@ -292,6 +310,15 @@ Odsek 5 dovoľuje **zvýšiť** sadzbu najviac o 50 %, ak ide o úkony mimoriadn
 
 Príklad: Advokát zastupuje troch žalobcov spoločnou žalobou so sadzbou 100 eur. Za podanie žaloby mu patrí 100 eur za prvého a po 50 eur za druhého a tretieho žalobcu, spolu 200 eur.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžf/75/2012](https://www.nsud.sk/data/att/a0b/630519.9bad73.pdf) — 20. 11. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžf-75-2012.md)
+  > „Žalobcovi súd nepriznal režijný paušál vo výške vyčíslenej vo vyjadrení zo dňa 9. decembra 2010 … pretože podľa § 16 ods. 3 vyhlášky 655/2004 Z. z. od klienta možno požadovať na náhradu výdavkov na miestne telekomunikačné výdavky a miestne prepravné sumu vo výške jednej stotiny výpočtového základu za každý úkon právnej služby, pričom advokát vykonal iba jeden úkon právnej služby … a pri spojení vecí sa v zmysle § 13 ods. 3 vyhlášky č. 655/2004 Z. z. zvyšuje iba tarifná odmena.“
+- *NS SR* [3Sžo/35/2012](https://obcan.justice.sk/content/public/item/cae33477-58aa-422e-96da-d434d7aa6941) — 11. 9. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Sžo-35-2012.md)
+  > „Predmet konania bol objektívne kumulovaný a pozostával z preskúmania zákonnosti šiestich samostatných rozhodnutí žalovaného, z ktorých každé rozhodnutie mohlo byť predmetom samostatnej žaloby.“
+  >
+  > „V prípade, keď žalobca v žalobe spojil šesť rozhodnutí žalovaného, z ktorých každé mohlo byť predmetom samostatnej žaloby, pri určení výšky tarifnej odmeny za tento úkon právnej služby sa má postupovať podľa § 13 ods. 3 vyhlášky č. 655/2004 Z.z. a v ostatných spojených veciach advokátovi patrí 1/3 základnej sadzby tarifnej odmeny.“
+
 ### § 13a — Úkony právnej služby v občianskom konaní a iné úkony právnej služby
 
 **Znenie predpisu:**
@@ -345,6 +372,12 @@ Odsek 2 vymenúva úkony ohodnotené **polovicou sadzby**: predbežné opatrenie
 Odsek 3 obmedzuje **reťazenie porád**: ak po porade nasleduje ďalšia porada bez toho, aby medzitým došlo k inému úkonu, odmena za ďalšiu poradu nepatrí, ibaže ide o prípad hodný osobitného zreteľa. Odsek 4 znižuje odmenu za pojednávanie, na ktorom sa **len vyhlásilo rozhodnutie** (polovica), a za pojednávanie **odročené bez prejednania veci** (štvrtina). Odsek 5 zakladá **analógiu**: neuvedené úkony sa odmeňujú ako úkony svojou povahou a účelom najbližšie.
 
 Príklad: Advokát prevzal vec, podal žalobu, zúčastnil sa jedného pojednávania (1,5 hodiny) a jedného odročeného pojednávania. Počet úkonov je 1 + 1 + 1 + 0,25 = 3,25 násobku základnej sadzby.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obo/35/2016](https://obcan.justice.sk/content/public/item/11367241-1f9e-4fc2-a4ad-3a9ad3e71888) — 31. 1. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obo-35-2016.md)
+  > „Ustanovenie § 13a ods. 1 písm. a/ až h/ vyhlášky vymedzuje úkony právne služby, za ktoré patrí odmena vo výške základnej sadzby úspešnému účastníkovi. 8. V predmetnej veci si úspešný účastník uplatnil právo na náhradu trov právnej služby (okrem iných úkonov) aj za nahliadnutie do spisu a za návrh zmenu účastníka na strane žalobcu, ktoré nie sú vymedzené v ust. § 13a ods. 1 písm. a/ až h/ ani v § 13a ods. 2 písm. a/ až f/ vyhlášky a pre tieto úkony neprichádza do úvahy ani použitie ods. 5 ustanovenia § 13a vyhlášky.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia; aktuálne znenie § 13a ods. 1 písm. e) výslovne zahŕňa aj nahliadnutie do súdneho spisu na súde.
 
 ### § 14 — Úkony právnej služby v trestnom konaní a v konaní o priestupkoch
 
@@ -446,6 +479,11 @@ Modifikácie týchto súm (zníženie pri procesných rozhodnutiach, zvýšenie 
 
 Príklad: Advokát určený Centrom právnej pomoci zastupuje oprávnenú osobu v pracovnom spore v prvom stupni a v odvolacom konaní. Patrí mu 150 eur za každý stupeň, spolu 300 eur.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/32/2016](https://obcan.justice.sk/content/public/item/9bef1532-011e-49cb-aafd-14ae456addaf) — 12. 7. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-32-2016.md)
+  > „V prípade, ak tejto osobe náhrada trov právneho zastúpenia nebola priznaná, advokátovi (pri splnení podmienok uvedených v citovanom ustanovení) prizná centrum odmenu za právne zastupovanie podľa … Ako už Najvyšší súd Slovenskej republiky uviedol, novelou Občianskeho súdneho poriadku účinnou od 01.01.2010 súdy stratili právomoc rozhodovať o odmene advokáta ustanoveného súdom a táto právomoc prešla na Centrum právnej pomoci, ktoré o odmene rozhoduje postupom podľa § 15 zákona č. 327/2005 Z. z. a podľa tretej hlavy druhej časti vyhlášky č. 655/2004 Z. z., na základe ktorej sa ustanovenému advokátovi za zastupovanie osoby v materiálnej núdzi priznáva paušálna odmena za konanie ako celok a nie odmena za jednotlivé úkony právnej služby podľa druhej hlavy druhej časti vyhlášky č. 655/2004 Z. z.“
+
 ### § 14b
 
 **Znenie predpisu:**
@@ -474,6 +512,11 @@ Odsek 5 určuje **100 eur** pri mimosúdnom vyriešení veci bez podania návrhu
 
 Príklad: Advokát zastupuje dvoch spoločníkov v obchodnoprávnom spore (200 eur). Odmena sa zvýši o 20 % na 240 eur; ak by Centrum uznalo vec za mimoriadne náročnú, mohlo by ju ďalej zvýšiť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/220/2015](https://obcan.justice.sk/content/public/item/d8c95705-9323-42fd-b79e-f5bf0f0fb578) — 28. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-220-2015.md)
+  > „Ako už Najvyšší súd SR uviedol, novelou OSP účinnou od 01.01.2010 súdy stratili právomoc rozhodovať o odmene advokáta ustanoveného súdom a táto právomoc prešla na Centrum právnej pomoci, ktoré o odmene rozhoduje postupom podľa § 15 zákona č. 327/2005 Z. z. podľa tretej hlavy druhej časti vyhlášky č. 655/2004 Z. z., na základe ktorej sa ustanovenému advokátovi za zastupovanie osoby priznáva paušálna odmena za konanie ako celok a nie odmena za jednotlivé úkony právnej služby podľa druhej hlavy druhej časti vyhlášky č. 655/2004 Z. z.“
+
 ### § 14c
 
 **Znenie predpisu:**
@@ -485,6 +528,11 @@ Ustanovenie § 14c vymedzuje **hranicu paušálneho režimu** Centra právnej po
 Ustanovenie tak oddeľuje dve situácie. Ak odmenu vypláca Centrum právnej pomoci, uplatní sa paušál podľa tretej hlavy. Ak však o náhrade trov zástupcu určeného Centrom rozhoduje súd (typicky pri rozhodovaní o náhrade trov konania), paušál sa nepoužije a odmena sa určí podľa všeobecných pravidiel vyhlášky, teda spravidla podľa tarifnej odmeny (§ 9 až § 14), čo zodpovedá aj § 18 ods. 1 a 2.
 
 Pre advokáta z toho vyplýva, že pri uplatňovaní nároku musí rozlíšiť, kto je adresátom nároku a na akom titule nárok spočíva, a podľa toho zvoliť spôsob výpočtu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sžk/29/2020](https://obcan.justice.sk/content/public/item/c9d15ff8-c6b2-4982-93f2-2f8b89dabbda) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-29-2020.md)
+  > „Ponosy žalobcu na to, že odmena ja paušálna a nezohľadňuje náročnosť úkonov, nedostatočne zohľadňujú úpravu § 15 zákona č. 327/2005 Z. z. a … Z nich je predovšetkým zrejmé, že odmena advokáta, ktorý bol určený oprávnenej osobe, je zásadne odlišná, ak bola oprávnenej osobe v konaní, v ktorom ju takýto advokát zastupuje, priznaná náhrada trov konania. … Paušálna odmena podľa § 14a a 14b vyhlášky č. 655/2004 Z. z. prichádza do úvahy len subsidiárne, ak náhrada trov konania nebola získaná alebo vymožená. Takáto úprava nevedie k žiadnej nespravodlivosti, ako sa to snaží žalobca naznačiť; je za ňou zreteľný motivačný účel, čo je dokonca v záujme oprávnených osôb, ktorým sa právna pomoc poskytuje.“
 
 #### ŠTVRTÁ HLAVA — PAUŠÁLNA ODMENA ADVOKÁTA ZA ZASTUPOVANIE OSOBY V KONANÍ O ODDLŽENÍ
 

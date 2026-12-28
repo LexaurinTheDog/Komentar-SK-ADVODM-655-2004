@@ -61,3 +61,8 @@ Odsek 1 stanovuje podmienky a výšku. Náhrada patrí pri úkonoch vykonávaný
 Odsek 2 rieši **spoločnú cestu pre viacerých klientov**. Ak advokát počas jednej cesty vykonáva úkony pre viacerých klientov, náhrada sa medzi nich **pomerne rozdelí**; advokát si nemôže uplatniť plnú náhradu voči každému z nich. Kritérium pomeru vyhláška neurčuje; prirodzené je rozdelenie rovným dielom alebo podľa času, ktorý sa jednotlivým klientom venoval.
 
 Príklad: Advokát so sídlom v Žiline cestuje na pojednávanie do Bratislavy; cesta tam trvá 2 hodiny 10 minút a späť 2 hodiny. Za cestu tam patrí náhrada za päť začatých polhodín, za cestu späť za štyri, spolu deväť šesťdesiatin výpočtového základu. Ak v ten deň zastupoval aj druhého klienta, náhrada sa rozdelí medzi oboch.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžr/65/2013](https://www.nsud.sk/data/att/1ac/629251.ee1da1.pdf) — 28. 1. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-65-2013.md)
+  > „Najvyšší súd nepriznal navrhovateľovi náhradu trov konania za stratu času pri úkone - podanie odvolania na NSSR … nakoľko podľa § 17 ods. 1 vyhl. patrí advokátovi náhrada za stratu času vo výške jednej šesťdesiatiny výpočtového základu za každú aj začatú polhodinu, ak ide o úkony právnej služby vykonávaných v mieste, ktoré nie je sídlom advokáta, a to za čas strávený cestou do tohto miesta a späť.“
