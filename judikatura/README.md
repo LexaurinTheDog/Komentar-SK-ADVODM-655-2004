@@ -22,6 +22,4 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 15 rozhodnutí,
 | NS SR | [8Sžo/270/2015](NS-SR-8Sžo-270-2015.md) | 26. 4. 2018 | rozsudok | § 18 | [NS-SR-8Sžo-270-2015.md](NS-SR-8Sžo-270-2015.md) |
 | NSS SR | [5Sžk/29/2020](NSS-SR-5Sžk-29-2020.md) | 23. 2. 2022 | rozsudok | § 14c | [NSS-SR-5Sžk-29-2020.md](NSS-SR-5Sžk-29-2020.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (17):** § 1, § 3, § 4, § 5, § 8, § 9, § 11, § 12, § 14, § 14d, § 15, § 16, § 19, § 20a, § 20d, § 21, § 22
-
-Ďalších 1 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+**Ustanovenia bez judikatúry z miestnych zdrojov (18):** § 1, § 3, § 4, § 5, § 7, § 8, § 9, § 11, § 12, § 14, § 14d, § 15, § 16, § 19, § 20a, § 20d, § 21, § 22
