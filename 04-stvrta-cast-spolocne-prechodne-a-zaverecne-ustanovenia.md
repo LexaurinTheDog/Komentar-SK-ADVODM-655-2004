@@ -27,6 +27,42 @@ Príklad: Advokát – platiteľ DPH si uplatňuje tarifnú odmenu 400 eur a re�
 - *NS SR* [8Sžo/270/2015](https://obcan.justice.sk/content/public/item/8dd87979-3bd6-4f81-8454-5f497ac39db7) — 26. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-270-2015.md)
   > „Právna zástupkyňa žalobcu mala nárok na odmenu za právne služby za jednotlivé úkony právnej služby spolu s príslušnou daňou z pridanej hodnoty. Právna zástupkyňa žalobcu bola pred podaním žaloby ako aj v priebehu súdneho konania advokátkou a súčasne aj platcom dane z pridanej hodnoty. Tieto skutočnosti preukázala krajskému súdu spolu s podaním žaloby, preto názor krajského súdu, ktorý konštatoval, že nevzniká právnej zástupkyni žalobcu právo na trovy právneho zastúpenia zvýšené o 20% dane z pridanej hodnoty (§ 18 ods. 3 vyhlášky č. 655/2004 Z. z.) z dôvodu, že nedoložila, že ako advokátka samostatne vykonávajúca advokáciu je platcom dane z pridanej hodnoty, odvolací súd vyhodnotil ako nesprávny.“
 
+**Zvýšenie náhrady o DPH v konkrétnom výpočte.** Pri dvoch úkonoch z roku 2025 súd vychádzal z odmeny 371 eur a paušálu 14,84 eura za úkon. Keďže zástupca bol platiteľom DPH, pripočítal 23 % vo výške 177,49 eura. Výsledná náhrada trov predstavovala 949,17 eura.
+
+*Ústavný súd SR, nález zo dňa 29. 1. 2026, [III. ÚS 652/2025](https://www.ustavnysud.sk/docDownload/75d8e61e-bfd5-4cb2-b99c-f40581f8d4d6).*
+
+**DPH v historickom výpočte náhrady.** Súd zohľadnil postavenie advokátky ako platiteľky DPH a použil zvýšenie o 20 %. Súčet dvoch odmien a dvoch paušálov podľa bodu 20 predstavuje 383,90 €. Po zvýšení zodpovedá priznanej náhrade 460,68 € (body 19 a 20).
+
+*Ústavný súd SR, nález zo dňa 15. 6. 2023, [III. ÚS 194/2023](https://www.ustavnysud.sk/docDownload/7c2b3f46-c53c-48ae-971f-addc281d4e76).*
+
+**Daň z odmeny aj náhrad.** Ústavný súd pri výpočte trov spoločného zastúpenia dvoch sťažovateliek pripočítal k odmene a paušálnym náhradám v úhrne 300,16 eura vtedajšiu 20 % daň vo výške 60,03 eura. Celková priznaná suma bola 360,19 eura (výrok 4 a časť III).
+
+*Ústavný súd SR, nález zo dňa 4. 3. 2015, [I. ÚS 764/2014](https://www.ustavnysud.sk/docDownload/2ddbe37a-5b8d-48e8-bd36-cfcc13e1922d).*
+
+**Základ zvýšenia o DPH.** Pri jednom uznanom úkone krajský súd pripočítal k odmene 136 € aj režijný paušál 8,84 €. Zo súčtu 144,84 € vypočítal daň a celkovú náhradu určil na 173,81 € (body 10 a 13 až 15).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 7. 2018, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/ae452f8b-9997-4744-990f-36ca96ddada1), ECLI:SK:KSBA:2018:1014202189.7.*
+
+**Preukázanie postavenia platiteľa DPH.** Po preukázaní tejto skutočnosti ústavný súd zvýšil sumu 360,75 eura za dva úkony vrátane paušálov o 20 % na 432,90 eura. Vo výroku priznal iba požadovaných 422,72 eura. Sadzba vychádza z výpočtu v posudzovanej veci (bod 42).
+
+*Ústavný súd SR, nález zo dňa 24. 3. 2022, [III. ÚS 431/2020](https://www.ustavnysud.sk/docDownload/a2c3ff2c-af69-481f-b1ca-18a90574e04f).*
+
+**Rozdiel jedného centa v medzisúčte.** Nález uvádza za prvé dva úkony s DPH 390,50 eura. Pri ďalšom úkone uvádza 207,75 eura, hoci vypísané zložky 163,33 eura, 9,80 eura a 34,63 eura dávajú 207,76 eura. Výrok 3 priznáva 598,26 eura, čo zodpovedá súčtu zložiek s prvými dvoma úkonmi (bod 31).
+
+*Ústavný súd SR, nález zo dňa 20. 3. 2019, [III. ÚS 443/2018](https://www.ustavnysud.sk/docDownload/e8233004-d875-4744-a014-7e810d5a031d).*
+
+**Úloha odseku 3 pri výpočte.** Odvolací súd v bode 10 upozornil na nesprávne použitie ustanovenia na určenie celkovej sumy. Vysvetlil, že upravuje zvýšenie odmeny a náhrady o DPH, ktorú je advokát povinný platiť.
+
+*Najvyšší súd SR, uznesenie zo dňa 28. 9. 2017, [5Obo/18/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144330), ECLI:SK:NSSR:2017:1095899842.2.*
+
+**Základ historického výpočtu DPH.** Pri dodatočne doloženom záverečnom vyjadrení súd v bode 7 počítal 20 % zo súčtu odmeny a paušálu. Suma 66,32 eura sa po zvýšení a zaokrúhlení premietla do zmeny náhrady o 79,58 eura.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 3. 6. 2020, [24Cb/183/1995](https://obcan.justice.sk/content/public/item/3ef23ffe-adfd-4480-a441-73602ef87136), ECLI:SK:KSBA:2020:1095899842.41.*
+
+**DPH z odmeny aj náhrad.** Pri troch písomných úkonoch v odvolacom konaní súd do základu zahrnul odmenu za zastupovanie troch žalobcov i režijné paušály. K sume 412,32 eura pripočítal pri sadzbe 20 % daň 82,46 eura (body 11 a 13 až 15).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 7. 12. 2017, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/d78bb428-0be3-46c2-9608-a8dfa6defe9c), ECLI:SK:KSBA:2017:1014202189.6.*
+
 ### § 19
 
 **Znenie predpisu:**
@@ -62,6 +98,9 @@ Rozhodujúcim kritériom je **deň vykonania úkonu**, nie deň uzavretia zmluvy
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [2Obdo/101/2021](https://obcan.justice.sk/content/public/item/c943422d-8c27-4d6f-a65d-728133cf5ebb) — 3. 10. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-101-2021.md)
+
+  **Zrušené rozhodnutie.** ÚS SR, III. ÚS 613/2023 z 10. apríla 2024, výrok 2, zrušil citované rozhodnutie a vec vrátil na ďalšie konanie. Najvyšší súd prekročil rozsah dovolacích dôvodov, keď zasiahol pre nepreskúmateľnosť, ktorú dovolateľ jednoznačne nenamietal (bod 28 nálezu). Po vrátení veci NS SR uznesením sp. zn. 2Obdo/19/2024 z 29. júla 2024 dovolanie odmietol. V námietke nesprávneho základu tarify videl iba polemiku s rozhodnutím (body 50 a 67). Z odmietnutia dovolania preto nemožno vyvodiť potvrdenie citovaného výkladu § 20.
+
   > „Dovolací súd poukazuje na ustanovenie § 20 Vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 655/2004 Z.z. o odmenách a náhradách advokátov za poskytovanie právnych služieb (ďalej len „Vyhláška č. 655/2004 Z.z.“), podľa ktorého ustanovenia sa za úkony právnych služieb vykonané pred dňom nadobudnutia účinnosti tejto vyhlášky patrí advokátovi odmena podľa doterajších predpisov. … Výpočet trov právneho zastúpenia pozostávajúcich z odmeny advokáta a náhrad jeho hotových výdavkov sa s poukazom na … spravuje Vyhláškou Ministerstva spravodlivosti Slovenskej republiky č. 163/2002 Z.z. o odmenách a náhradách advokátov za poskytovanie právnych služieb (ďalej len „Vyhláška č. 163/2002 Z.z.“), resp. jeho sadzobníkom, ktorý bol platný a účinný v čase vykonania štyroch úkonov právnych úkonov advokátom a konania vo veci (3MCdo/17/2010).“
 
 ### § 20a — Prechodné ustanovenie účinné od 1. júna 2009
