@@ -100,7 +100,11 @@ Príklad: Advokát mal za paušál 3 000 eur zastupovať klienta v celom konaní
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [1Obdo/46/2024](https://obcan.justice.sk/content/public/item/30343937-00bc-43da-bb50-fc86c26e05e9) — 17. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-46-2024.md)
-  > „Z rozhodnutia sp. zn. 5Cdo/80/2020 zase vyplýva záver, že pokiaľ zmluvné strany mali pre prípad úspechu vo veci dohodnutú podielovú odmenu a pre prípad neúspechu vo veci mali dohodnutú paušálnu odmenu, avšak z dôvodu predčasnej smrti advokáta k právoplatnému skončeniu veci nedošlo (a teda úspech a ani neúspech nebol v konaní dosiahnutý), treba na daný prípad aplikovať … pričom advokátovi patrí pomerná časť dohodnutej paušálnej odmeny.“
+  > „Z rozhodnutia sp. zn. 5Cdo/80/2020 zase vyplýva záver, že pokiaľ zmluvné strany mali pre prípad úspechu vo veci dohodnutú podielovú odmenu a pre prípad neúspechu vo veci mali dohodnutú paušálnu odmenu, avšak z dôvodu predčasnej smrti advokáta k právoplatnému skončeniu veci nedošlo (a teda úspech a ani neúspech nebol v konaní dosiahnutý), treba na daný prípad aplikovať § 6 vyhlášky č. 655/2004 Z. z., pričom advokátovi patrí pomerná časť dohodnutej paušálnej odmeny.“
+
+  **Význam pre § 6 (body 31–32 a 43–46).** V bode 44 súd opisuje záver zo skoršej veci 5Cdo/80/2020. V prejednávanej veci zostalo sporné, či si strany popri podielovej odmene dohodli aj paušálnu odmenu. Odvolací súd dostatočne nevysvetlil, prečo na spor nedopadajú rozhodnutia označené žalovanou. Najvyšší súd preto zasiahol výlučne z procesného dôvodu podľa § 420 písm. f) CSP. O nároku na pomernú časť paušálnej odmeny sám nerozhodol.
+
+  **Ďalšie posúdenie odmeny.** V bode 48, výslovne označenom ako *obiter dictum*, súd uviedol, že najprv treba zistiť, či bola dohodnutá odmena a akého druhu. Tarifná odmena by prichádzala do úvahy až vtedy, ak by mandatárovi nevznikol nárok na zmluvne dohodnutú odmenu.
 
 #### Podielová odmena
 
@@ -216,6 +220,18 @@ Príklad: Pri žalobe o zaplatenie 10 000 eur prevyšuje hodnota sumu 6 638,78 e
 - *NS SR* [4MCdo/15/2013](https://obcan.justice.sk/content/public/item/355ca22b-e832-4d0e-9bc3-0e197093d74a) — 27. 1. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4MCdo-15-2013.md)
   > „V preskúmavanej veci je nepochybné, že predmetom konania je určenie vlastníctva k nehnuteľnosti označenej žalobkyňou. Podkladom pre stanovenie základnej hodnoty za jeden úkon právnej služby je určenie hodnoty spornej nehnuteľnosti. Súdy pri stanovení hodnoty nehnuteľnosti vychádzajú zo všeobecnej (trhovej) hodnoty veci.“
 
+**Tarifná hodnota pri obrane proti obnove.** V bode 6 okresný súd vychádzal z hodnoty pôvodného sporu 7 738,30 €. Presah nad 6 638,78 € tvorí jeden začatý úsek po 1 659,70 €. K základnej sume 220,74 € tak prislúcha 16,60 €, čo zodpovedá priznanej sadzbe 237,34 € za úkon.
+
+*Okresný súd Košice II, uznesenie zo dňa 16. 5. 2018, [33Cb/40/2016](https://obcan.justice.sk/content/public/item/b27030ec-ff2c-4ce1-9b61-6f07242d72c9), ECLI:SK:OSKE2:2018:7216206669.3.*
+
+**Nevysvetlený výber hodnoty nehnuteľností.** V bode 10 odvolací súd vytkol, že prvá inštancia pri určení odmeny za úkon nevysvetlila voľbu hodnoty zo znaleckého posudku namiesto postupu podľa § 11 ods. 1 písm. a). Poukázal pritom aj na spôsob vyrubenia súdneho poplatku.
+
+*Najvyšší súd SR, uznesenie zo dňa 28. 9. 2017, [5Obo/18/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144330), ECLI:SK:NSSR:2017:1095899842.2.*
+
+**Peňažné plnenie z titulu vrátenia daru.** Žalobca žiadal zaplatenie 454 594,19 eura s príslušenstvom. Hoci nárok odôvodnil vrátením daru, predmetom samostatného konania bola konkrétna peňažná suma. Ústavný súd preto nepovažoval použitie ods. 2 pri určení tarifnej hodnoty za svojvoľné ani nepredvídateľné (body 14 až 18).
+
+*Ústavný súd SR, uznesenie zo dňa 14. 4. 2026, [III. ÚS 229/2026](https://www.ustavnysud.sk/docDownload/38502779-6594-4db6-a440-e6e1f6cc07a5).*
+
 ### § 11
 
 **Znenie predpisu:**
@@ -245,6 +261,74 @@ Odsek 3 určuje sadzbu **jednej štvrtiny výpočtového základu** pre zastupov
 Odsek 4 určuje sadzbu **jednej šestiny výpočtového základu** pre konania podľa Správneho súdneho poriadku a nižšiu sadzbu jednej trinástiny v dávkových veciach sociálneho poistenia a vo veciach sociálnych služieb.
 
 Príklad: Ak by výpočtový základ bol hypoteticky 1 300 eur, sadzba podľa odseku 1 by bola 100 eur za úkon, podľa odseku 3 325 eur a podľa odseku 4 prvej vety približne 216,67 eura.
+
+**Úkony z roku 2007 pred Ústavným súdom SR.** Ustanovený advokát uplatnil náhradu bez vyčíslenia. Súd podľa vtedajšieho odseku 2 vychádzal zo sadzby 2 970 Sk za úkon. Započítal prevzatie a prípravu zastúpenia, doplnenie podania a vyjadrenie. Po pripočítaní paušálu 178 Sk ku každému z troch úkonov priznal spolu 9 444 Sk. Ide o výpočet podľa dobovej tarify.
+
+*Ústavný súd SR, nález zo dňa 31. 1. 2008, [II. ÚS 108/07](https://www.ustavnysud.sk/docDownload/fac9a121-e849-41ed-9ea6-a66de184f827).*
+
+**Historická sadzba pri ústavnej sťažnosti.** V časti III nálezu súd odkázal na vtedajšiu úpravu jednej šestiny výpočtového základu. Zo základu 721,40 eura vyčíslil odmenu za prevzatie a prípravu zastúpenia a za písomné podanie vo veci samej po 120,23 eura. S paušálom po 7,21 eura dosiahla náhrada 254,88 eura. Odkaz nálezu na odsek 2 treba čítať so zreteľom na znenie pred 1. júnom 2010, keď sa pravidlo presunulo do odseku 3.
+
+*Ústavný súd SR, nález zo dňa 28. 10. 2010, [III. ÚS 87/2010](https://www.ustavnysud.sk/docDownload/f76c1d7b-a91a-498f-9cde-47829f8d4cff).*
+
+**Sadzba pri ústavnej sťažnosti v trestnej veci.** Pri zastupovaní vo veci súdnej ochrany v konaní o povolení obnovy použil ústavný súd § 11 ods. 3. Za prevzatie a prípravu zastúpenia aj za podanie sťažnosti v roku 2021 priznal po 181,17 eura. K odmene za každý úkon pripočítal osobitne režijný paušál (bod 36).
+
+*Ústavný súd SR, nález zo dňa 26. 5. 2022, [IV. ÚS 203/2022](https://www.ustavnysud.sk/docDownload/dc14970e-d2e3-4c15-b972-8353158b9932).*
+
+**Rozhodný rok pri vyčíslení odmeny.** Hoci nález bol vydaný v januári 2026, ústavný súd použil pri oboch priznaných úkonoch sadzbu za rok 2025, keď sa uskutočnili. Za jeden úkon vychádzal zo sumy 371 eur. Osobitne pripočítal režijný paušál a DPH.
+
+*Ústavný súd SR, nález zo dňa 29. 1. 2026, [III. ÚS 652/2025](https://www.ustavnysud.sk/docDownload/75d8e61e-bfd5-4cb2-b99c-f40581f8d4d6).*
+
+**Odmena za doplnenie ústavnej sťažnosti.** Pri výpočte podľa ods. 3 ústavný súd zohľadnil dva úkony ustanoveného advokáta v roku 2022. Za prevzatie a prípravu zastúpenia a za doplnenie ústavnej sťažnosti započítal po 193,50 eura. Režijný paušál pripočítal osobitne (bod 3).
+
+*Ústavný súd SR, uznesenie zo dňa 30. 6. 2022, [III. ÚS 530/2021](https://www.ustavnysud.sk/docDownload/6d3adf61-c221-4a1e-850f-40824f6f35ac).*
+
+**Odmena za dva úkony v roku 2021.** Pri úspešnej námietke prieťahov priznal ústavný súd za prevzatie a prípravu zastúpenia a za podanie ústavnej sťažnosti po 181,17 eura. S dvoma režijnými paušálmi dosiahla náhrada trov 384,08 eura (výrok 3 a bod 32).
+
+*Ústavný súd SR, nález zo dňa 30. 11. 2021, [III. ÚS 436/2021](https://www.ustavnysud.sk/docDownload/576e3f8a-0044-4d3c-8d0b-2de7763a3f53).*
+
+**Sadzby za úkony v rôznych rokoch.** Pri výpočte podľa vtedy použitých sadzieb ústavný súd priradil prevzatiu a príprave zastúpenia v roku 2018 odmenu 153,50 € a podaniu ústavnej sťažnosti v roku 2023 odmenu 208,67 €. Pri prvom úkone odkázal na plnomocenstvo z 27. februára 2018 (bod 20).
+
+*Ústavný súd SR, nález zo dňa 15. 6. 2023, [III. ÚS 194/2023](https://www.ustavnysud.sk/docDownload/7c2b3f46-c53c-48ae-971f-addc281d4e76).*
+
+**Historický výpočet v konaní pred Ústavným súdom.** Pri troch úkonoch z roku 2019 vychádzal súd z priemernej mesačnej mzdy 980 eur za prvý polrok 2018. Podľa odseku 3 vyčíslil odmenu za jeden úkon na 163,33 eura. Zohľadnil prevzatie a prípravu zastupovania, sťažnosť a písomné podanie vo veci samej (bod 40).
+
+*Ústavný súd SR, nález zo dňa 22. 10. 2019, [II. ÚS 100/2019](https://www.ustavnysud.sk/docDownload/c1bbe8f4-3293-4e80-8e9b-73831c173969).*
+
+**Spor o existenciu záložného práva.** Krajský súd pri preskúmaní trov odlíšil predmet určovacieho sporu od určenia vlastníctva. Za správne pokladal použitie jednej trinástiny výpočtového základu podľa vtedajšieho odseku 1 písm. a). Výšku náhrady však vrátil na nové rozhodnutie aj vzhľadom na počet úkonov a zastupovanie dvoch účastníkov (body 103 a 104).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 29. 11. 2016, [2Cob/5/2016](https://obcan.justice.sk/content/public/item/3c1500f1-b1f0-4be7-a129-7fe04e886757), ECLI:SK:KSBA:2016:1213241377.1.*
+
+**Tarifný výpočet a uplatnená suma.** V konaní pred Ústavným súdom predstavovala odmena za dva úkony v roku 2018 po 153,50 eura spolu 307 eur. S paušálmi a DPH súd vypočítal 390,50 eura. Viazaný návrhom priznal iba požadovaných 192,14 eura (časť III a výrok 3).
+
+*Ústavný súd SR, nález zo dňa 15. 11. 2018, [IV. ÚS 321/2018](https://www.ustavnysud.sk/docDownload/2b5da4c5-9110-4d76-bf32-a58d0d8f34f8).*
+
+**Sadzba pri sťažnosti na prieťahy.** Pri troch úkonoch z roku 2020 Ústavný súd použil podľa vtedajšieho odseku 3 sadzbu 177 eur za úkon. Po pripočítaní troch paušálnych náhrad po 10,62 eura priznal 562,86 eura (bod 25).
+
+*Ústavný súd SR, nález zo dňa 11. 2. 2021, [II. ÚS 352/2020](https://www.ustavnysud.sk/docDownload/9837355f-0309-4428-bcf4-3302ade4ea64).*
+
+**Základná sadzba pred znížením.** Ústavný súd pri dvoch úkonoch vykonaných v roku 2014 vychádzal podľa vtedajšieho odseku 3 zo sumy 134 eur za úkon pre každú zo zastúpených spoločností. Na tento základ aplikoval zníženie za spoločné zastupovanie (časť III).
+
+*Ústavný súd SR, nález zo dňa 4. 3. 2015, [I. ÚS 764/2014](https://www.ustavnysud.sk/docDownload/2ddbe37a-5b8d-48e8-bd36-cfcc13e1922d).*
+
+**Číselne vyjadrená pohľadávka a predmet určenia.** V bode 12 krajský súd vychádzal z určovacej povahy sporu o pravosť a výšku pohľadávky proti podstate. Pri trovách odvolania preto použil sadzbu pre neoceniteľný predmet. Hoci vo výroku o pohľadávke figurovalo 398 327 €, základnú odmenu za úkon v roku 2016 určil na 64,53 €.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 7. 12. 2017, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/d78bb428-0be3-46c2-9608-a8dfa6defe9c), ECLI:SK:KSBA:2017:1014202189.6.*
+
+**Vyjadrenie k dovolaniu v určovacom spore.** Aj pri dovolacích trovách súd v bode 11 vychádzal z povahy žaloby o určenie pohľadávky. Za rozhodujúci pre sadzbu považoval rok 2017, keď bolo vypracované uznané vyjadrenie. Za základ jedného úkonu vzal 68 € (body 13 a 14).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 7. 2018, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/ae452f8b-9997-4744-990f-36ca96ddada1), ECLI:SK:KSBA:2018:1014202189.7.*
+
+**Tri úkony v dvoch kalendárnych rokoch.** Ústavný súd pri určení náhrady použil za úkon v roku 2018 tarifnú odmenu 153,50 eura a za úkon v roku 2019 sumu 163,33 eura. Spolu s príslušnými paušálmi priznal za prevzatie a prípravu zastúpenia, podanie sťažnosti a vyjadrenie 498,55 eura (bod 32).
+
+*Ústavný súd SR, nález zo dňa 20. 2. 2020, [II. ÚS 157/2019](https://www.ustavnysud.sk/docDownload/4002ca62-7019-4a9a-844b-10529781046b).*
+
+**Platnosť zmluvy a cena nehnuteľností.** Podľa bodu 6 bolo predmetom konania posúdenie platnosti kúpnej zmluvy. Hoci nehnuteľnosti mali vyčísliteľnú hodnotu, súd ich cenu nepoužil za tarifný základ. Použil odsek 1 písm. a).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 3. 6. 2020, [24Cb/183/1995](https://obcan.justice.sk/content/public/item/3ef23ffe-adfd-4480-a441-73602ef87136), ECLI:SK:KSBA:2020:1095899842.41.*
+
+**Poradie otázok pri výbere sadzby.** Súd najprv zisťuje, či možno predmet sporu oceniť peniazmi. Aj pri kladnej odpovedi skúma výnimky podľa ods. 1 písm. b) a c). Pri žalobe o zaplatenie konkrétnej sumy s príslušenstvom sa žalobca márne dovolával prvej časti písm. a). Skoršie prípady sa týkali vrátenia nehnuteľnosti alebo podielu bez požiadavky na príslušenstvo (body 15 až 18).
+
+*Ústavný súd SR, uznesenie zo dňa 14. 4. 2026, [III. ÚS 229/2026](https://www.ustavnysud.sk/docDownload/38502779-6594-4db6-a440-e6e1f6cc07a5).*
 
 ### § 12 — Tarifná odmena advokáta za zastupovanie klienta v trestnom konaní a v konaní o priestupkoch
 
@@ -319,6 +403,18 @@ Príklad: Advokát zastupuje troch žalobcov spoločnou žalobou so sadzbou 100 
   >
   > „V prípade, keď žalobca v žalobe spojil šesť rozhodnutí žalovaného, z ktorých každé mohlo byť predmetom samostatnej žaloby, pri určení výšky tarifnej odmeny za tento úkon právnej služby sa má postupovať podľa § 13 ods. 3 vyhlášky č. 655/2004 Z.z. a v ostatných spojených veciach advokátovi patrí 1/3 základnej sadzby tarifnej odmeny.“
 
+**Dve spoločne zastúpené sťažovateľky.** Pri prevzatí a príprave zastúpenia a pri podaní sťažnosti znížil Ústavný súd sadzbu zo 134 na 67 eur za úkon a osobu. Za dva úkony pre dve sťažovateľky tak určil odmenu 268 eur pred paušálnymi náhradami a daňou (časť III).
+
+*Ústavný súd SR, nález zo dňa 4. 3. 2015, [I. ÚS 764/2014](https://www.ustavnysud.sk/docDownload/2ddbe37a-5b8d-48e8-bd36-cfcc13e1922d).*
+
+**Tri spoločné úkony v odvolacom konaní.** Pri každom úkone súd započítal 64,53 € za prvého a po 32,26 € za ďalších dvoch žalobcov. Ide o sumy použité v bodoch 13 a 14. Spolu s jedným paušálom 8,39 € na úkon vyšlo 137,44 € za úkon a 412,32 € pred daňou.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 7. 12. 2017, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/d78bb428-0be3-46c2-9608-a8dfa6defe9c), ECLI:SK:KSBA:2017:1014202189.6.*
+
+**Spoločná odpoveď troch žalobcov.** V bodoch 13 a 14 súd pri vyjadrení z 19. decembra 2017 ponechal za prvého žalobcu 68 € a za druhého a tretieho započítal po 34 €. Takto vyčíslená odmena predstavovala 136 € pred pripočítaním paušálu a dane.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 7. 2018, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/ae452f8b-9997-4744-990f-36ca96ddada1), ECLI:SK:KSBA:2018:1014202189.7.*
+
 ### § 13a — Úkony právnej služby v občianskom konaní a iné úkony právnej služby
 
 **Znenie predpisu:**
@@ -378,6 +474,26 @@ Príklad: Advokát prevzal vec, podal žalobu, zúčastnil sa jedného pojednáv
 - *NS SR* [3Obo/35/2016](https://obcan.justice.sk/content/public/item/11367241-1f9e-4fc2-a4ad-3a9ad3e71888) — 31. 1. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obo-35-2016.md)
   > „Ustanovenie § 13a ods. 1 písm. a/ až h/ vyhlášky vymedzuje úkony právne služby, za ktoré patrí odmena vo výške základnej sadzby úspešnému účastníkovi. 8. V predmetnej veci si úspešný účastník uplatnil právo na náhradu trov právnej služby (okrem iných úkonov) aj za nahliadnutie do spisu a za návrh zmenu účastníka na strane žalobcu, ktoré nie sú vymedzené v ust. § 13a ods. 1 písm. a/ až h/ ani v § 13a ods. 2 písm. a/ až f/ vyhlášky a pre tieto úkony neprichádza do úvahy ani použitie ods. 5 ustanovenia § 13a vyhlášky.“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia; aktuálne znenie § 13a ods. 1 písm. e) výslovne zahŕňa aj nahliadnutie do súdneho spisu na súde.
+
+**Rozsah priznanej náhrady za písomné podania.** Ústavný súd pri výpočte podľa ods. 1 písm. a) a c) zohľadnil prevzatie a prípravu zastúpenia a podanie ústavnej sťažnosti. Pri replike skúmal jej obsahový prínos. Náhradu za ňu v tejto veci nepriznal, pretože súdu neposkytla nové skutočnosti ani informácie.
+
+*Ústavný súd SR, nález zo dňa 29. 1. 2026, [III. ÚS 652/2025](https://www.ustavnysud.sk/docDownload/75d8e61e-bfd5-4cb2-b99c-f40581f8d4d6).*
+
+**Replika v konaní o ústavnej sťažnosti.** Pri náhrade trov súd zohľadnil prevzatie a prípravu zastúpenia a podanie sťažnosti. Pri replike z 31. mája 2023 poukázal na jej obsah bez prínosu pre objasnenie veci aj na to, že sťažovateľka náhradu za ňu nežiadala (bod 20).
+
+*Ústavný súd SR, nález zo dňa 15. 6. 2023, [III. ÚS 194/2023](https://www.ustavnysud.sk/docDownload/7c2b3f46-c53c-48ae-971f-addc281d4e76).*
+
+**Stanovisko ako tretí úkon.** Ústavný súd pri náhrade trov podľa odseku 1 písm. a) a c) započítal okrem prevzatia a prípravy zastúpenia a podania sťažnosti aj stanovisko sťažovateľa k vyjadreniu okresného súdu v konaní o prieťahoch (bod 25).
+
+*Ústavný súd SR, nález zo dňa 11. 2. 2021, [II. ÚS 352/2020](https://www.ustavnysud.sk/docDownload/9837355f-0309-4428-bcf4-3302ade4ea64).*
+
+**Dva uznané úkony.** V bode 5 okresný súd podľa odseku 1 písm. a) započítal prípravu a prevzatie zastúpenia z 21. júna 2016. Pod písm. c) zaradil písomné vyjadrenie k odvolaniu proti zamietnutiu obnovy doručené 5. augusta 2016.
+
+*Okresný súd Košice II, uznesenie zo dňa 16. 5. 2018, [33Cb/40/2016](https://obcan.justice.sk/content/public/item/b27030ec-ff2c-4ce1-9b61-6f07242d72c9), ECLI:SK:OSKE2:2018:7216206669.3.*
+
+**Prínos repliky pre rozhodnutie o trovách.** Ústavný súd zahrnul do náhrady prevzatie a prípravu zastúpenia v roku 2019 a podanie sťažnosti v roku 2020. Náklady na stanovisko k vyjadreniu najvyššieho súdu nepriznal, keďže neprinieslo skutkové ani právne argumenty s vplyvom na rozhodnutie. Išlo o posúdenie náhrady v konkrétnom konaní (body 41 a 42).
+
+*Ústavný súd SR, nález zo dňa 24. 3. 2022, [III. ÚS 431/2020](https://www.ustavnysud.sk/docDownload/a2c3ff2c-af69-481f-b1ca-18a90574e04f).*
 
 ### § 14 — Úkony právnej služby v trestnom konaní a v konaní o priestupkoch
 

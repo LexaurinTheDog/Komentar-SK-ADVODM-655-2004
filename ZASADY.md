@@ -20,7 +20,7 @@ Vyťažených bolo 16 judikatúrnych téz z 15 miestnych rozhodnutí.
 ### [§ 6](02-druha-cast-odmena-advokata.md)
 
 - *NS SR* [1Obdo/46/2024](judikatura/NS-SR-1Obdo-46-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/30343937-00bc-43da-bb50-fc86c26e05e9)) — 17. 12. 2025, uznesenie, citovaná pasáž
-  > „Z rozhodnutia sp. zn. 5Cdo/80/2020 zase vyplýva záver, že pokiaľ zmluvné strany mali pre prípad úspechu vo veci dohodnutú podielovú odmenu a pre prípad neúspechu vo veci mali dohodnutú paušálnu odmenu, avšak z dôvodu predčasnej smrti advokáta k právoplatnému skončeniu veci nedošlo (a teda úspech a ani neúspech nebol v konaní dosiahnutý), treba na daný prípad aplikovať … pričom advokátovi patrí pomerná časť dohodnutej paušálnej odmeny.“
+  > „Z rozhodnutia sp. zn. 5Cdo/80/2020 zase vyplýva záver, že pokiaľ zmluvné strany mali pre prípad úspechu vo veci dohodnutú podielovú odmenu a pre prípad neúspechu vo veci mali dohodnutú paušálnu odmenu, avšak z dôvodu predčasnej smrti advokáta k právoplatnému skončeniu veci nedošlo (a teda úspech a ani neúspech nebol v konaní dosiahnutý), treba na daný prípad aplikovať § 6 vyhlášky č. 655/2004 Z. z., pričom advokátovi patrí pomerná časť dohodnutej paušálnej odmeny.“
 
 ### [§ 10 — Tarifná odmena advokáta za zastupovanie v občianskom konaní a iné úkony právnej služby](02-druha-cast-odmena-advokata.md)
 
@@ -71,6 +71,9 @@ Vyťažených bolo 16 judikatúrnych téz z 15 miestnych rozhodnutí.
 ### [§ 20](04-stvrta-cast-spolocne-prechodne-a-zaverecne-ustanovenia.md)
 
 - *NS SR* [2Obdo/101/2021](judikatura/NS-SR-2Obdo-101-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/c943422d-8c27-4d6f-a65d-728133cf5ebb)) — 3. 10. 2022, uznesenie, citovaná pasáž
+
+  **Zrušené rozhodnutie.** ÚS SR, III. ÚS 613/2023 z 10. apríla 2024, výrok 2, zrušil citované rozhodnutie a vec vrátil na ďalšie konanie. Najvyšší súd prekročil rozsah dovolacích dôvodov, keď zasiahol pre nepreskúmateľnosť, ktorú dovolateľ jednoznačne nenamietal (bod 28 nálezu). Po vrátení veci NS SR uznesením sp. zn. 2Obdo/19/2024 z 29. júla 2024 dovolanie odmietol. V námietke nesprávneho základu tarify videl iba polemiku s rozhodnutím (body 50 a 67). Z odmietnutia dovolania preto nemožno vyvodiť potvrdenie citovaného výkladu § 20.
+
   > „Dovolací súd poukazuje na ustanovenie § 20 Vyhlášky Ministerstva spravodlivosti Slovenskej republiky č. 655/2004 Z.z. o odmenách a náhradách advokátov za poskytovanie právnych služieb (ďalej len „Vyhláška č. 655/2004 Z.z.“), podľa ktorého ustanovenia sa za úkony právnych služieb vykonané pred dňom nadobudnutia účinnosti tejto vyhlášky patrí advokátovi odmena podľa doterajších predpisov. … Výpočet trov právneho zastúpenia pozostávajúcich z odmeny advokáta a náhrad jeho hotových výdavkov sa s poukazom na … spravuje Vyhláškou Ministerstva spravodlivosti Slovenskej republiky č. 163/2002 Z.z. o odmenách a náhradách advokátov za poskytovanie právnych služieb (ďalej len „Vyhláška č. 163/2002 Z.z.“), resp. jeho sadzobníkom, ktorý bol platný a účinný v čase vykonania štyroch úkonov právnych úkonov advokátom a konania vo veci (3MCdo/17/2010).“
 
 ### [§ 20b — Prechodné ustanovenie k úpravám účinným od 1. júna 2010](04-stvrta-cast-spolocne-prechodne-a-zaverecne-ustanovenia.md)
